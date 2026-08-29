@@ -31,16 +31,6 @@ Main Devices
 - Serial WAN connections
 - Central WAN Cloud (PT-Cloud)
 
----
-
-🗺️ IP Addressing
-
-Network| Gateway / Router IP| Purpose
-"172.16.1.0/24"| "172.16.1.1"| HQ LAN
-"192.168.1.0/24"| "192.168.1.1"| Branch 1 LAN
-"192.168.2.0/24"| "192.168.2.1"| Branch 2 LAN
-"192.168.3.0/24"| "192.168.3.1"| Branch 3 LAN
-"10.1.1.0/24"| WAN addressing| Serial / WAN connectivity
 
 ---
 
