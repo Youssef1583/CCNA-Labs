@@ -124,19 +124,15 @@ The DHCP configuration provides:
 
 DHCP Configuration
 
-ip dhcp pool <pool-name>
-network <network-address> <subnet-mask>
-default-router <gateway-ip>
+ip dhcp pool + (pool-name)
+
+network + (network-address) (subnet-mask)
+
+default-router + (gateway-ip)
+
 dns-server 8.8.8.8
 
-Example
-
-ip dhcp pool HQ
-network 172.16.1.0 255.255.255.0
-default-router 172.16.1.1
-dns-server 8.8.8.8
-
-This allows devices in the network to receive their IP configuration automatically instead of being configured manually.
+---> This allows devices in the network to receive their IP configuration automatically instead of being configured manually.
 
 ---
 
@@ -148,10 +144,11 @@ The lab also introduced Frame Relay encapsulation on the Serial interface.
 
 Frame Relay Configuration
 
-interface Serial <interface-number>
-encapsulation frame-relay
+int S (interface-number)
 
-Serial connectivity was tested using Ping to verify communication between the connected routers.
+en fr
+
+---> Serial connectivity was tested using Ping to verify communication between the connected routers.
 
 ---
 
@@ -161,7 +158,7 @@ ARP was used to examine the relationship between IP addresses and MAC addresses 
 
 Display ARP Table
 
-show arp
+---> show arp
 
 The command displays the router's ARP table and helps identify the MAC address associated with a known IP address.
 
@@ -187,7 +184,7 @@ Several Cisco IOS commands were used throughout the lab to verify configurations
 
 Check Interface Status
 
-show ip interface brief
+---> show ip interface brief
 
 Used to quickly verify:
 
@@ -197,31 +194,31 @@ Used to quickly verify:
 
 Check CDP Neighbors
 
-show cdp neighbors
+---> show cdp neighbors
 
 Used to discover directly connected Cisco devices.
 
 Display Detailed CDP Information
 
-show cdp neighbors detail
+---> show cdp neighbors detail
 
 Provides additional information about neighboring Cisco devices and their interfaces.
 
 Check Routing Table
 
-show ip route
+---> show ip route
 
 Used to verify directly connected networks and dynamically learned routes.
 
 Check Routing Protocols
 
-show ip protocols
+---> show ip protocols
 
 Used to verify routing protocol configuration and routing parameters.
 
 Display ARP Table
 
-show arp
+---> show arp
 
 Used to verify IP-to-MAC address mappings.
 
@@ -233,25 +230,25 @@ Connectivity between routers and end devices was verified using several testing 
 
 Ping
 
-ping <IP-address>
+ping (IP-address)
 
 Used to test reachability between network devices.
 
 Telnet
 
-telnet <IP-address>
+telnet (IP-address)
 
 Used to test remote access to configured routers.
 
 Traceroute
 
-traceroute <IP-address>
+tracert (IP-address)
 
 Used to identify the path taken by packets through the network.
 
 Broadcast Ping
 
-ping <broadcast-IP>
+ping (broadcast-IP)
 
 Used to test broadcast behavior within a local network.
 
@@ -261,7 +258,7 @@ Used to test broadcast behavior within a local network.
 
 After completing the configuration and testing, the router configurations were saved using:
 
-write
+-----> wr
 
 This ensures that the configured settings are preserved.
 
