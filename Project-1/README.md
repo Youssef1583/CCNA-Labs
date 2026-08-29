@@ -15,10 +15,11 @@ The topology is intentionally simple to provide a practical environment for appl
 The topology consists of:
 
 - 3 Cisco Routers
+- 2 Cisco Switches
 - 2 Company Branches
 - 1 Core Router
 - Serial connections between routers
-- End devices connected to the branch networks
+- End devices connected to the switches
 
 ---
 
