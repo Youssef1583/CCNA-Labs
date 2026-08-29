@@ -38,15 +38,15 @@ Basic configurations were applied to all routers, including:
 
 Basic Commands
 
-enable
-configure terminal
-hostname <hostname>
+-enable
+-configure terminal
+-hostname 
 
-enable secret <password>
+-enable secret <password>
 
-line vty 0 4
-password <password>
-login
+-line vty 0 4
+-password 
+-login
 
 ---
 
@@ -57,7 +57,7 @@ RIPv2 was configured on all routers to enable dynamic exchange of routing inform
 router rip
 version 2
 no auto-summary
-network <network-address>
+network +(network-address) 
 
 ---
 
@@ -67,27 +67,31 @@ Several Cisco IOS commands were used to verify the configuration and troubleshoo
 
 Check Interface Status
 
-show ip interface brief
+--> show ip interface brief
 
 Used to verify interface IP addresses and their status.
 
+
 Check Directly Connected Cisco Devices
 
-show cdp neighbors
+--> show cdp neighbors
+
 
 Display Detailed CDP Information
 
-show cdp neighbors detail
+--> show cdp neighbors detail
+
 
 Check Routing Table
 
-show ip route
+--> show ip route
 
 Used to verify the routes learned by the routers.
 
+
 Check Routing Protocols
 
-show ip protocols
+--> show ip protocols
 
 Used to verify the RIPv2 configuration and routing parameters.
 
@@ -99,7 +103,7 @@ Connectivity between devices was tested using:
 
 Ping
 
-ping + (IP-address)
+---> ping + (IP-address)
 
 Used to verify connectivity between network devices.
 
