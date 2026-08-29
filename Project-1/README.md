@@ -79,7 +79,6 @@ Check Interface Status
 Used to verify interface IP addresses and their status.
 
 
-
 Check Directly Connected Cisco Devices
 
 --> show cdp neighbors
