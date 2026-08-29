@@ -99,19 +99,19 @@ Connectivity between devices was tested using:
 
 Ping
 
-ping <IP-address>
+ping + (IP-address)
 
 Used to verify connectivity between network devices.
 
 Telnet
 
-telnet <IP-address>
+---> telnet + (IP-address)
 
 Used to test remote access and connectivity to the routers.
 
 Traceroute
 
-traceroute <IP-address>
+---> tracert + (IP-address)
 
 Used to verify the path taken by packets through the network.
 
@@ -121,7 +121,7 @@ Used to verify the path taken by packets through the network.
 
 After completing the configuration and testing the network, the router configurations were saved using:
 
-write
+---> wr
 
 ---
 
@@ -156,4 +156,4 @@ This lab helped me practice:
 
 Beginner – CCNA Fundamentals
 
------>>>This project was created as a practical exercise to apply the networking concepts learned during CCNA studies.<<<-----
+                                ----->>>This project was created as a practical exercise to apply the networking concepts learned during CCNA studies.<<<-----
