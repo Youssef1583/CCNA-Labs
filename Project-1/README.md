@@ -78,16 +78,13 @@ Check Interface Status
 
 Used to verify interface IP addresses and their status.
 
-
 Check Directly Connected Cisco Devices
 
 --> show cdp neighbors
 
-
 Display Detailed CDP Information
 
 --> show cdp neighbors detail
-
 
 Check Routing Table
 
