@@ -38,15 +38,16 @@ Basic configurations were applied to all routers, including:
 
 Basic Commands
 
--enable
--configure terminal
--hostname 
+enable
+configure terminal
 
--enable secret <password>
+hostname 
 
--line vty 0 4
--password 
--login
+enable secret <password>
+
+line vty 0 4
+password 
+login
 
 ---
 
