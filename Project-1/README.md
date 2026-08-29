@@ -59,9 +59,12 @@ login
 RIPv2 was configured on all routers to enable dynamic exchange of routing information between the networks.
 
 router rip
+
 version 2
+
 no auto-summary
-network +(network-address) 
+
+network + (network-address) 
 
 ---
 
