@@ -1,6 +1,6 @@
 CCNA Lab 1 – Basic Router Configuration, RIPv2 & Troubleshooting
 
-📌 Description
+📌 Description :
 
 This is a simple Cisco Packet Tracer lab created to practice fundamental CCNA networking concepts.
 
