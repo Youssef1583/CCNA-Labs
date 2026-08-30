@@ -83,13 +83,14 @@ The routers use EIGRP to exchange routing information and dynamically learn remo
 
 EIGRP Configuration
 
-router eigrp 222
+---> router eigrp 222
 
-network + (network-address)
+---> network + (network-address)
 
-no auto-summary
+---> no auto-summary
 
-The EIGRP process ID used in this lab is:
+
+* The EIGRP process ID used in this lab is:
 
 **** 222 ****
 
@@ -114,13 +115,13 @@ The DHCP configuration provides:
 
 DHCP Configuration
 
-ip dhcp pool + (pool-name)
+---> ip dhcp pool + (pool-name)
 
-network + (network-address) (subnet-mask)
+---> network + (network-address) (subnet-mask)
 
-default-router + (gateway-ip)
+---> default-router + (gateway-ip)
 
-dns-server 8.8.8.8
+---> dns-server 8.8.8.8
 
 ---> This allows devices in the network to receive their IP configuration automatically instead of being configured manually.
 
@@ -134,9 +135,9 @@ The lab also introduced Frame Relay encapsulation on the Serial interface.
 
 Frame Relay Configuration
 
-int S (interface-number)
+---> int S (interface-number)
 
-en fr
+---> en fr
 
 ---> Serial connectivity was tested using Ping to verify communication between the connected routers.
 
@@ -162,7 +163,7 @@ Broadcast connectivity was also tested using the broadcast address of the local 
 
 Example
 
-ping 172.16.1.255
+---> ping 172.16.1.255
 
 Broadcast testing helps demonstrate how broadcast traffic behaves within a local network.
 
@@ -220,25 +221,25 @@ Connectivity between routers and end devices was verified using several testing 
 
 Ping
 
-ping (IP-address)
+---> ping (IP-address)
 
 Used to test reachability between network devices.
 
 Telnet
 
-telnet (IP-address)
+---> telnet (IP-address)
 
 Used to test remote access to configured routers.
 
 Traceroute
 
-tracert (IP-address)
+---> tracert (IP-address)
 
 Used to identify the path taken by packets through the network.
 
 Broadcast Ping
 
-ping (broadcast-IP)
+---> ping (broadcast-IP)
 
 Used to test broadcast behavior within a local network.
 
