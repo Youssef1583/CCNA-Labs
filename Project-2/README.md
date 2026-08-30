@@ -123,7 +123,7 @@ DHCP Configuration
 
 ---> dns-server 8.8.8.8
 
----> This allows devices in the network to receive their IP configuration automatically instead of being configured manually.
+---> [This allows devices in the network to receive their IP configuration automatically instead of being configured manually.]
 
 ---
 
@@ -139,7 +139,7 @@ Frame Relay Configuration
 
 ---> en fr
 
----> Serial connectivity was tested using Ping to verify communication between the connected routers.
+---> [Serial connectivity was tested using Ping to verify communication between the connected routers.] 
 
 ---
 
